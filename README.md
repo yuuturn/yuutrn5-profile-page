@@ -28,4 +28,4 @@ Cloudflare Workers Builds (Git 連携) を使用する。Astro が生成した `
 
 CI の認証やアカウント選択でエラーが出た場合は、[cf の CI 認証設定](https://developers.cloudflare.com/cf/ci/#provide-credentials)を確認する。
 
-Node.js は [`.node-version`](./.node-version) の `22.23.5` を使用する。
+Node.js は [`.node-version`](./.node-version) で指定されたバージョンを使用する。

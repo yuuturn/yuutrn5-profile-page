@@ -9,7 +9,7 @@
 **yuuturn5** の静的プロフィールページ。
 
 スタック: **Astro**(静的出力)。Astro と Cloudflare CLI がサポートする Node.js を使う(`package.json` の `engines.node` を参照)。
-Node バージョンは `.node-version`(22.23.5)で固定しており、Cloudflare Workers Builds のビルド環境にも適用される。Node を更新する際は `.node-version` も忘れずに更新すること。
+Node バージョンは `.node-version` で固定しており、Cloudflare Workers Builds のビルド環境にも適用される。Node を更新する際は `.node-version` も忘れずに更新すること。
 GitHub リポジトリ: https://github.com/yuuturn/yuutrn5-profile-page (public、デフォルトブランチ `main`)
 
 ## 確定済みの決定事項(再議論しない)

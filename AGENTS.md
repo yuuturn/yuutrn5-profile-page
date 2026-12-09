@@ -34,7 +34,7 @@ SNS ハンドルは `yuuturn5` だが、GitHub のユーザー名は **`yuuturn`
 - dev: `npm run dev`(フォアグラウンド)/ `npx astro dev --background` でバックグラウンド起動。後者は `npx astro dev stop|status|logs` で管理する。
 - build: `npm run build` → `dist/` に完全静的出力。
 - preview: `npm run preview`。
-- Cloudflare Workers Builds: ビルドコマンドは `npm run build`。デプロイコマンドは現行の `npx wrangler versions upload` から `npm run upload` へ移行する。手順は [README.md](./README.md) を参照。
+- Cloudflare Workers Builds: Build command は `npm run build`。Deploy command と Version command はどちらも `npm run upload`。詳細は [README.md](./README.md) を参照。
 - アップロードの検証: ビルド後に `npm run upload -- --dry-run`。`cf` に `./dist` を直接渡すため Wrangler や Cloudflare Vite プラグインは不要。
 
 ## favicon
@@ -53,4 +53,4 @@ SNS ハンドルは `yuuturn5` だが、GitHub のユーザー名は **`yuuturn`
 
 - カスタムドメイン: **https://profile.yfujii.net**(第一 URL)
 - workers.dev: https://yuutrn5-profile-page.yuuturn5.workers.dev
-- `main` への push で Cloudflare Workers Builds が自動ビルド・デプロイする(Git 統合)。
+- `main` への push で Cloudflare Workers Builds が自動ビルドし、新しい Worker バージョンをアップロードする。本番トラフィックの切り替えは別操作。

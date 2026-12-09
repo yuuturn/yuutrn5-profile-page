@@ -4,8 +4,6 @@ dist/
 .astro/
 # Cloudflare CLI output and local state
 .cloudflare/
-# wrangler local state
-.wrangler/
 
 # dependencies
 node_modules/

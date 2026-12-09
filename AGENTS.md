@@ -8,8 +8,8 @@
 
 **yuuturn5** の静的プロフィールページ。
 
-スタック: **Astro**(静的出力)。Node.js `>=22.12.0` が必要。
-Node バージョンは `.node-version`(22.23.1)で固定しており、Cloudflare Workers Builds のビルド環境にも適用される。Node を更新する際は `.node-version` も忘れずに更新すること。
+スタック: **Astro**(静的出力)。Astro と Cloudflare CLI がサポートする Node.js を使う(`package.json` の `engines.node` を参照)。
+Node バージョンは `.node-version`(22.23.5)で固定しており、Cloudflare Workers Builds のビルド環境にも適用される。Node を更新する際は `.node-version` も忘れずに更新すること。
 GitHub リポジトリ: https://github.com/yuuturn/yuutrn5-profile-page (public、デフォルトブランチ `main`)
 
 ## 確定済みの決定事項(再議論しない)
@@ -34,7 +34,8 @@ SNS ハンドルは `yuuturn5` だが、GitHub のユーザー名は **`yuuturn`
 - dev: `npm run dev`(フォアグラウンド)/ `npx astro dev --background` でバックグラウンド起動。後者は `npx astro dev stop|status|logs` で管理する。
 - build: `npm run build` → `dist/` に完全静的出力。
 - preview: `npm run preview`。
-- Cloudflare Workers Builds 設定: ビルドコマンド `npm run build`、デプロイコマンド `npx wrangler versions upload`。配信ディレクトリは `wrangler.jsonc` の `assets.directory`(`./dist`)で指定する。
+- Cloudflare Workers Builds: ビルドコマンドは `npm run build`。デプロイコマンドは現行の `npx wrangler versions upload` から `npm run upload` へ移行する。手順は [README.md](./README.md) を参照。
+- アップロードの検証: ビルド後に `npm run upload -- --dry-run`。`cf` に `./dist` を直接渡すため Wrangler や Cloudflare Vite プラグインは不要。
 
 ## favicon
 

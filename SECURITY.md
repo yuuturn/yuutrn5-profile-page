@@ -1,21 +1,18 @@
-# Security Policy
+# セキュリティポリシー
 
-## Supported Versions
+## 対応範囲
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+このリポジトリは、Astro で生成した静的アセットを Cloudflare Workers で配信する[プロフィールサイト](https://profile.yfujii.net)です。
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+現在の本番サイトと、`main` ブランチのソースコード・依存関係・ビルド／デプロイ設定が対象です。修正は `main` に反映し、過去のコミットやデプロイへの個別の修正提供は行いません。外部リンク先や外部サービス自体の問題は、各サービスの窓口へ報告してください。
 
-## Reporting a Vulnerability
+## 脆弱性の報告
 
-Use this section to tell people how to report a vulnerability.
+[GitHub の非公開脆弱性報告フォーム](https://github.com/yuuturn/yuutrn5-profile-page/security/advisories/new)から報告してください。修正や公開時期を調整できるよう、公開 Issue や PR に脆弱性の詳細を記載しないでください。
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+報告には、分かる範囲で以下を含めてください。
+
+- 影響を受ける URL、ファイル、またはコミット
+- 問題を確認した手順と、想定される影響
+
+認証情報や個人情報が含まれる場合は、伏せてください。報告内容を確認し、必要に応じて GitHub の非公開スレッドで追加情報の確認や修正・公開時期の調整を行います。返信や修正の期限は設けていません。

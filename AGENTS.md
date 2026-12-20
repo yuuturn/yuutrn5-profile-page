@@ -27,6 +27,7 @@ SNS ハンドルは `yuuturn5` だが、GitHub のユーザー名は **`yuuturn`
 - X (Twitter): https://x.com/yuuturn5
 - Bluesky: https://bsky.app/profile/yuuturn5.yfujii.net (`yfujii.net` 配下のカスタムドメイン)
 - GitHub: https://github.com/yuuturn
+- 個人ブログ: https://blog.yfujii.net/
 - ブログ(はてなブログ): https://yuuturn0422.hatenablog.jp/
 
 ## コマンド

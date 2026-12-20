@@ -1,6 +1,6 @@
 ---
 interface Props {
-	icon: 'x' | 'bluesky' | 'github' | 'blog';
+	icon: 'x' | 'bluesky' | 'github' | 'blog' | 'emdash';
 }
 
 const { icon } = Astro.props;
@@ -40,6 +40,16 @@ const { icon } = Astro.props;
 				clip-rule="evenodd"
 				d="M12 4.6c.62 2.6 3.1 4.4 3.1 7v6.6a1.8 1.8 0 0 1-1.8 1.8h-2.6a1.8 1.8 0 0 1-1.8-1.8V11.6c0-2.6 2.48-4.4 3.1-7ZM12 12.45a1.35 1.35 0 1 0 0 2.7 1.35 1.35 0 0 0 0-2.7Z"
 			/>
+		</svg>
+	)
+}
+
+{/* EmDash mark, redrawn in monochrome from https://emdashcms.com/brand/favicon.svg */}
+{
+	icon === 'emdash' && (
+		<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+			<rect x="1.5" y="1.5" width="21" height="21" rx="3.5" stroke="currentColor" stroke-width="1.8" />
+			<rect x="6" y="11" width="12" height="2" fill="currentColor" />
 		</svg>
 	)
 }
